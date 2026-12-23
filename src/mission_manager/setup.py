@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'status_publisher = mission_manager.status_publisher:main',
+            'status_subscriber = mission_manager.status_subscriber:main',
         ],
     },
 )
