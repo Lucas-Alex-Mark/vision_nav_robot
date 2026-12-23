@@ -21,7 +21,7 @@ def generate_launch_description():
         PythonLaunchDescriptionSource(os.path.join(
             get_package_share_directory('ros_gz_sim'),
             'launch', 'gz_sim.launch.py')),
-        launch_arguments={'gz_args': '-r ' + world}.items())
+        launch_arguments={'gz_args': '-r -s ' + world}.items())
 
     spawn = Node(
         package='ros_gz_sim', executable='create',
